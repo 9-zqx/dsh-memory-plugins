@@ -1,0 +1,23 @@
+{
+  "name": "dsh-mem-recall",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Each turn, searches the global memory ledger for lines related to what the user just said and appends the hits as a clearly-labelled context message.",
+  "type": "module",
+  "main": "lib/index.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "manifestVersion": 1
+  },
+  "files": [
+    "lib/index.js",
+    "lib/recall.py",
+    "cordis.patch.yml"
+  ],
+  "license": "MIT"
+}

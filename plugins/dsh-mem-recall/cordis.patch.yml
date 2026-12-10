@@ -1,0 +1,4 @@
+# 每轮把他说的话拿去全局记忆库捞几条相关片段，附在用户消息后面。
+- insert:
+    - id: mem-recall
+      name: 'dsh-mem-recall'

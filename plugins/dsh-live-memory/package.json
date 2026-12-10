@@ -1,0 +1,18 @@
+{
+  "name": "dsh-live-memory",
+  "version": "0.1.0",
+  "description": "跨会话/跨端：把每个会话最近说的话写进共享目录，另一头每轮读到",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "manifestVersion": 1
+}
